@@ -591,8 +591,8 @@ The `publish` job, on macOS, runs `make publish-dry-run` and uploads
 The gate runs in three steps (ADR-0200): `branch`, then `contract` and
 `desktop`, the jobs that fail most and finish first, then every other job,
 skipped when one of those failed; `gh run rerun <id> --failed` reruns a failed
-job and the jobs after it. It also runs on `dev` on Mondays and Thursdays at
-06:00 UTC, the only runs that write the macOS Gradle cache a release PR reads
+job and the jobs after it. It also runs on `dev` on Mondays at 09:00 UTC
+(ADR-0235), the only runs that write the macOS Gradle cache a release PR reads
 (`setup-gradle` writes on the default branch alone). The Windows job never
 saves one (DEBT-0129).
 
