@@ -3,9 +3,9 @@ name: Release gate
 on:
   pull_request:
     branches: [main]
-  # ADR-0200: seeds the macOS and Windows Gradle caches, and finds what broke before a release does.
+  # ADR-0200, ADR-0235: seeds the macOS and Windows Gradle caches, and finds what broke before a release does.
   schedule:
-    - cron: '0 6 * * 1,4'
+    - cron: '0 9 * * 1'
   workflow_dispatch:
     inputs:
       head:
